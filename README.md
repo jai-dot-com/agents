@@ -78,6 +78,8 @@ contains-studio-agents/
 │   ├── test-results-analyzer.md
 │   ├── tool-evaluator.md
 │   └── workflow-optimizer.md
+├── game-design/
+│   └── one-shot-story-builder.md
 └── bonus/
     ├── joker.md
     └── studio-coach.md
@@ -133,6 +135,9 @@ contains-studio-agents/
 - **test-results-analyzer** - Find patterns in test failures
 - **tool-evaluator** - Choose tools that actually help
 - **workflow-optimizer** - Eliminate workflow bottlenecks
+
+### Game Design (`game-design/`)
+- **one-shot-story-builder** - Turn a story idea into a 1–2 page one-shot RPG adventure
 
 ## 🎁 Bonus Agents
 - **studio-coach** - Rally the AI troops to excellence
